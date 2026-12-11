@@ -1,0 +1,177 @@
+/*
+  Maison Bistro responsive and accessibility safeguards.
+  Loaded after the page-specific stylesheets.
+*/
+
+html {
+  max-width: 100%;
+  overflow-x: clip;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+img,
+video,
+svg,
+canvas {
+  max-width: 100%;
+}
+
+img {
+  height: auto;
+}
+
+button,
+input,
+select,
+textarea {
+  max-width: 100%;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 2px solid var(--gold, #c49a58);
+  outline-offset: 4px;
+}
+
+.nav-links a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.menu-toggle {
+  min-width: 44px;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+}
+
+.menu-open {
+  overflow: hidden;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.form-feedback,
+.form-note,
+.contact-faq,
+.footer-column,
+.footer-brand,
+.booking-detail,
+.confirmation-details {
+  overflow-wrap: anywhere;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea,
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  min-width: 0;
+}
+
+@media (max-width: 760px) {
+  .header {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .nav-links {
+    width: 100%;
+    max-width: 100vw;
+    padding: 90px 8% 40px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+
+  .hero,
+  .section-padding,
+  .booking-section,
+  .contact-section {
+    max-width: 100%;
+  }
+
+  .hero h1,
+  .contact-hero h1,
+  .experience-hero h1,
+  .gallery-hero h1 {
+    overflow-wrap: break-word;
+    hyphens: auto;
+  }
+
+  .hero-actions,
+  .form-row,
+  .booking-layout {
+    min-width: 0;
+  }
+
+  .hero-actions .btn,
+  .booking-submit,
+  .contact-submit {
+    max-width: 100%;
+  }
+
+  .footer-top,
+  .footer-bottom {
+    min-width: 0;
+  }
+}
+
+@media (max-width: 420px) {
+  .header {
+    padding-inline: 5%;
+  }
+
+  .logo {
+    max-width: calc(100vw - 100px);
+  }
+
+  .hero {
+    padding-inline: 6%;
+  }
+
+  .hero h1,
+  .contact-hero h1,
+  .experience-hero h1,
+  .gallery-hero h1 {
+    font-size: clamp(2.75rem, 13vw, 4rem);
+    letter-spacing: -1.5px;
+  }
+
+  .btn {
+    white-space: normal;
+    text-align: center;
+  }
+
+  .footer-bottom {
+    gap: 8px 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

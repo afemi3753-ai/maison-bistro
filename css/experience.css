@@ -1,0 +1,599 @@
+
+/* =====================================
+   MAISON BISTRO — EXPERIENCE PAGE
+===================================== */
+
+.experience-hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background: #211914;
+    color: #f5efe5;
+}
+
+.experience-hero-image {
+    position: absolute;
+    inset: 0;
+    background-image: url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=2200&q=90");
+    background-size: cover;
+    background-position: center;
+    transform: scale(1.08);
+}
+
+.experience-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(24, 17, 13, .88),
+        rgba(24, 17, 13, .35),
+        rgba(24, 17, 13, .12)
+    );
+}
+
+.experience-hero-content {
+    position: relative;
+    z-index: 2;
+    width: min(850px, 90%);
+    margin-left: 10%;
+    padding-top: 80px;
+}
+
+.experience-hero-content .eyebrow,
+.eyebrow {
+    display: inline-block;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #b99b70;
+    margin-bottom: 25px;
+}
+
+.experience-hero h1 {
+    font-family: var(--heading);
+    font-size: clamp(65px, 9vw, 125px);
+    font-weight: 400;
+    line-height: .9;
+    letter-spacing: -3px;
+    margin-bottom: 30px;
+}
+
+.experience-hero h1 em,
+.experience-intro h2 em,
+.gallery-heading h2 em,
+.atmosphere-content h2 em,
+.craft-content h2 em,
+.hospitality-heading h2 em,
+.experience-cta h2 em {
+    color: #bd9d6d;
+    font-weight: 400;
+}
+
+.experience-hero-content > p {
+    max-width: 420px;
+    color: rgba(255,255,255,.72);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.experience-scroll {
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+    margin-top: 65px;
+    color: #f5efe5;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.scroll-line {
+    width: 65px;
+    height: 1px;
+    background: #bd9d6d;
+}
+
+.experience-hero-number {
+    position: absolute;
+    right: 8%;
+    bottom: 50px;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #fff;
+}
+
+
+/* INTRODUCTION */
+
+.experience-intro {
+    background: #f5f1e9;
+}
+
+.experience-intro-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(45, 35, 25, .15);
+    padding-bottom: 25px;
+}
+
+.intro-index {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #777;
+}
+
+.experience-intro-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 100px;
+    align-items: center;
+    padding-top: 90px;
+}
+
+.experience-intro h2,
+.gallery-heading h2,
+.atmosphere-content h2,
+.craft-content h2,
+.hospitality-heading h2 {
+    font-family: var(--heading);
+    font-size: clamp(45px, 6vw, 78px);
+    font-weight: 400;
+    line-height: 1.02;
+    color: #30241d;
+}
+
+.experience-intro-copy {
+    max-width: 430px;
+}
+
+.experience-intro-copy p {
+    font-size: 13px;
+    line-height: 2;
+    color: #756c64;
+    margin-bottom: 20px;
+}
+
+
+/* ATMOSPHERE */
+
+.atmosphere-section {
+    min-height: 700px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    background: #201712;
+    color: #fff;
+}
+
+.atmosphere-image {
+    position: absolute;
+    inset: 0;
+}
+
+.atmosphere-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(20, 14, 11, .85),
+        rgba(20, 14, 11, .15)
+    );
+}
+
+.atmosphere-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.atmosphere-content {
+    position: relative;
+    z-index: 2;
+    max-width: 600px;
+    margin-left: 10%;
+    padding: 100px 0;
+}
+
+.atmosphere-content h2 {
+    color: #fff;
+    margin-bottom: 25px;
+}
+
+.atmosphere-content p {
+    max-width: 390px;
+    color: rgba(255,255,255,.7);
+    font-size: 13px;
+    line-height: 2;
+}
+
+
+/* EDITORIAL GALLERY */
+
+.experience-gallery-section {
+    background: #f5f1e9;
+}
+
+.gallery-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 50px;
+    margin-bottom: 65px;
+}
+
+.gallery-heading h2 {
+    margin-top: 10px;
+}
+
+.gallery-heading > p {
+    max-width: 310px;
+    color: #756c64;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 8px;
+}
+
+.experience-gallery {
+    display: grid;
+    grid-template-columns: 1.2fr .8fr;
+    gap: 25px;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    background: #d8d0c4;
+}
+
+.gallery-large {
+    grid-row: span 2;
+    min-height: 700px;
+}
+
+.gallery-small {
+    min-height: 335px;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    inset: 0;
+    object-fit: cover;
+    transition: transform .9s cubic-bezier(.2,.7,.2,1);
+}
+
+.gallery-item:hover img {
+    transform: scale(1.06);
+}
+
+.gallery-item::after {
+    content: "";
+    position: absolute;
+    inset: 45% 0 0;
+    background: linear-gradient(transparent, rgba(0,0,0,.65));
+}
+
+.gallery-caption {
+    position: absolute;
+    z-index: 2;
+    bottom: 25px;
+    left: 30px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    color: white;
+}
+
+.gallery-caption span {
+    font-size: 9px;
+    color: #d5b68a;
+}
+
+.gallery-caption p {
+    font-family: var(--heading);
+    font-size: 25px;
+}
+
+
+/* CULINARY CRAFT */
+
+.craft-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #e8e0d4;
+    min-height: 650px;
+}
+
+.craft-image {
+    min-height: 600px;
+    overflow: hidden;
+}
+
+.craft-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.craft-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 100px 12%;
+}
+
+.craft-content h2 {
+    margin-bottom: 30px;
+}
+
+.craft-content > p {
+    color: #746a60;
+    font-size: 13px;
+    line-height: 2;
+    max-width: 420px;
+    margin-bottom: 35px;
+}
+
+.text-link {
+    color: #30241d;
+    font-size: 9px;
+    letter-spacing: 2px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #bd9d6d;
+}
+
+.text-link span {
+    margin-left: 12px;
+    color: #a37d4e;
+}
+
+
+/* HOSPITALITY */
+
+.hospitality-section {
+    background: #f5f1e9;
+}
+
+.hospitality-heading {
+    text-align: center;
+    margin-bottom: 90px;
+}
+
+.hospitality-heading h2 {
+    margin-top: 10px;
+}
+
+.hospitality-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border-top: 1px solid rgba(45,35,25,.2);
+    border-bottom: 1px solid rgba(45,35,25,.2);
+}
+
+.hospitality-card {
+    padding: 45px 35px;
+    border-right: 1px solid rgba(45,35,25,.2);
+}
+
+.hospitality-card:last-child {
+    border-right: none;
+}
+
+.hospitality-number {
+    color: #b99b70;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.hospitality-card h3 {
+    font-family: var(--heading);
+    font-weight: 500;
+    font-size: 29px;
+    color: #30241d;
+    margin: 30px 0 15px;
+}
+
+.hospitality-card p {
+    font-size: 12px;
+    line-height: 1.9;
+    color: #756c64;
+    max-width: 280px;
+}
+
+
+/* FINAL CTA */
+
+.experience-cta {
+    min-height: 650px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    overflow: hidden;
+    background: #211914;
+}
+
+.experience-cta-image {
+    position: absolute;
+    inset: 0;
+    background-image: url("https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?auto=format&fit=crop&w=2000&q=90");
+    background-position: center;
+    background-size: cover;
+}
+
+.experience-cta-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(25,17,12,.72);
+}
+
+.experience-cta-content {
+    position: relative;
+    z-index: 2;
+    padding: 100px 20px;
+}
+
+.experience-cta h2 {
+    font-family: var(--heading);
+    font-size: clamp(50px, 7vw, 85px);
+    font-weight: 400;
+    line-height: 1;
+    margin-bottom: 25px;
+}
+
+.experience-cta-content > p {
+    color: rgba(255,255,255,.7);
+    font-size: 13px;
+    margin-bottom: 35px;
+}
+
+.experience-cta .btn {
+    display: inline-block;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .experience-intro-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .experience-gallery {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .gallery-large {
+        grid-column: span 2;
+        grid-row: auto;
+        min-height: 500px;
+    }
+
+    .gallery-small {
+        min-height: 350px;
+    }
+
+    .craft-content {
+        padding: 70px 8%;
+    }
+
+    .hospitality-card {
+        padding: 35px 20px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .experience-hero {
+        min-height: 90vh;
+    }
+
+    .experience-hero-content {
+        margin-left: 7%;
+    }
+
+    .experience-hero h1 {
+        font-size: clamp(55px, 14vw, 78px);
+        letter-spacing: -2px;
+    }
+
+    .experience-hero-number {
+        right: 7%;
+        bottom: 30px;
+    }
+
+    .experience-intro-top {
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .intro-index {
+        font-size: 8px;
+        text-align: right;
+    }
+
+    .experience-intro-grid {
+        padding-top: 55px;
+    }
+
+    .experience-intro h2,
+    .gallery-heading h2,
+    .atmosphere-content h2,
+    .craft-content h2,
+    .hospitality-heading h2 {
+        font-size: 52px;
+    }
+
+    .atmosphere-section {
+        min-height: 600px;
+    }
+
+    .atmosphere-content {
+        margin-left: 7%;
+        padding-right: 7%;
+    }
+
+    .gallery-heading {
+        display: block;
+        margin-bottom: 40px;
+    }
+
+    .gallery-heading > p {
+        margin-top: 20px;
+    }
+
+    .experience-gallery {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .gallery-large,
+    .gallery-small {
+        min-height: 420px;
+    }
+
+    .craft-section {
+        grid-template-columns: 1fr;
+    }
+
+    .craft-image {
+        min-height: 400px;
+    }
+
+    .craft-content {
+        padding: 75px 7%;
+    }
+
+    .hospitality-heading {
+        margin-bottom: 50px;
+    }
+
+    .hospitality-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hospitality-card {
+        border-right: none;
+        border-bottom: 1px solid rgba(45,35,25,.2);
+        padding: 35px 5px;
+    }
+
+    .hospitality-card:last-child {
+        border-bottom: none;
+    }
+
+    .experience-cta {
+        min-height: 550px;
+    }
+
+}

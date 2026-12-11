@@ -1,0 +1,440 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171411">
+
+  <title>Reservations | Maison Bistro</title>
+  <meta name="description" content="Reserve your dining experience at Maison Bistro.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+
+  <header class="header" id="header">
+
+    <a href="index.html" class="logo">MAISON<span>.</span></a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">Our Story</a>
+      <a href="menu.html">Our Menu</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <a href="reservations.html" class="nav-reserve">
+      Reserve a Table <span>↗</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+      aria-label="Toggle navigation" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+
+    <section class="hero reservation-hero">
+
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+
+        <span class="eyebrow hero-eyebrow">
+          AN INVITATION TO EXPERIENCE MAISON
+        </span>
+
+        <h1>
+          A table<br>
+          <em>awaits you.</em>
+        </h1>
+
+        <p>
+          Some moments deserve a beautiful setting.
+          Let us make your next dining experience
+          unforgettable.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#booking" class="btn btn-gold">
+            Make a Reservation ↓
+          </a>
+        </div>
+
+      </div>
+
+      <div class="hero-bottom">
+        <span>RESERVATIONS</span>
+        <span>MAISON BISTRO</span>
+        <span>ABUJA · NIGERIA</span>
+      </div>
+
+    </section>
+
+    <!-- INTRODUCTION -->
+
+    <section class="reservation-intro section-padding">
+
+      <span class="eyebrow">YOUR EXPERIENCE BEGINS HERE</span>
+
+      <h2>
+        An evening worth<br>
+        <em>looking forward to.</em>
+      </h2>
+
+      <p>
+        Whether it's an intimate dinner, a special
+        celebration or simply a moment to unwind,
+        we look forward to welcoming you.
+      </p>
+
+    </section>
+
+    <!-- BOOKING AREA -->
+
+    <section class="booking-section section-padding" id="booking">
+
+      <div class="booking-layout">
+
+        <!-- LEFT INFORMATION -->
+
+        <div class="booking-info reveal">
+
+          <span class="eyebrow">01 — PLAN YOUR VISIT</span>
+
+          <h2>
+            Make it<br>
+            <em>memorable.</em>
+          </h2>
+
+          <p>
+            Complete the details below to arrange
+            your preferred dining experience.
+          </p>
+
+          <div class="booking-divider"></div>
+
+          <div class="booking-detail">
+            <span>OPENING HOURS</span>
+            <p>Tuesday – Sunday</p>
+            <p>12:00 PM – 10:00 PM</p>
+          </div>
+
+          <div class="booking-detail">
+            <span>LOCATION</span>
+            <p>Maison Bistro</p>
+            <p>Abuja, Nigeria</p>
+          </div>
+
+          <div class="booking-detail">
+            <span>NEED ASSISTANCE?</span>
+            <p>Contact our reservations team.</p>
+            <a href="contact.html">Get in touch ↗</a>
+          </div>
+
+        </div>
+
+        <!-- BOOKING FORM -->
+
+        <div class="booking-form-container reveal">
+
+          <div class="booking-form-heading">
+            <span class="eyebrow">YOUR RESERVATION</span>
+            <h3>Reserve your table.</h3>
+            <p>All fields marked * are required.</p>
+          </div>
+
+          <form id="reservationForm">
+
+            <div class="form-row">
+
+              <div class="form-group">
+                <label for="guestName">Full Name *</label>
+                <input
+                  type="text"
+                  id="guestName"
+                  name="guestName"
+                  placeholder="Your name"
+                  autocomplete="name"
+                  required
+                  maxlength="80">
+              </div>
+
+              <div class="form-group">
+                <label for="guestEmail">Email Address *</label>
+                <input
+                  type="email"
+                  id="guestEmail"
+                  name="guestEmail"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                  required>
+              </div>
+
+            </div>
+
+            <div class="form-row">
+
+              <div class="form-group">
+                <label for="bookingDate">Preferred Date *</label>
+                <input
+                  type="date"
+                  id="bookingDate"
+                  name="bookingDate"
+                  required>
+              </div>
+
+              <div class="form-group">
+                <label for="bookingTime">Preferred Time *</label>
+
+                <select id="bookingTime" name="bookingTime" required>
+                  <option value="">Select a time</option>
+                  <option value="12:00 PM">12:00 PM</option>
+                  <option value="1:00 PM">1:00 PM</option>
+                  <option value="2:00 PM">2:00 PM</option>
+                  <option value="3:00 PM">3:00 PM</option>
+                  <option value="4:00 PM">4:00 PM</option>
+                  <option value="5:00 PM">5:00 PM</option>
+                  <option value="6:00 PM">6:00 PM</option>
+                  <option value="7:00 PM">7:00 PM</option>
+                  <option value="8:00 PM">8:00 PM</option>
+                  <option value="9:00 PM">9:00 PM</option>
+                </select>
+
+              </div>
+
+            </div>
+
+            <div class="form-row">
+
+              <div class="form-group">
+                <label for="guestCount">Number of Guests *</label>
+
+                <select id="guestCount" name="guestCount" required>
+                  <option value="">Select guests</option>
+                  <option value="1">1 Guest</option>
+                  <option value="2">2 Guests</option>
+                  <option value="3">3 Guests</option>
+                  <option value="4">4 Guests</option>
+                  <option value="5">5 Guests</option>
+                  <option value="6">6 Guests</option>
+                  <option value="7">7 Guests</option>
+                  <option value="8">8 Guests</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="occasion">Occasion</label>
+
+                <select id="occasion" name="occasion">
+                  <option value="Regular Dining">Regular Dining</option>
+                  <option value="Birthday">Birthday</option>
+                  <option value="Anniversary">Anniversary</option>
+                  <option value="Business Dinner">Business Dinner</option>
+                  <option value="Celebration">Special Celebration</option>
+                </select>
+              </div>
+
+            </div>
+
+            <div class="form-group">
+              <label for="specialRequests">
+                Special Requests (Optional)
+              </label>
+
+              <textarea
+                id="specialRequests"
+                name="specialRequests"
+                rows="4"
+                maxlength="500"
+                placeholder="Tell us about any special arrangements...">
+              </textarea>
+            </div>
+
+            <p class="form-disclaimer">
+              Demo form only: submitting displays a sample confirmation. It does not check availability or create a real reservation.
+            </p>
+
+            <button type="submit" class="btn btn-gold booking-submit">
+              Confirm Reservation <span>↗</span>
+            </button>
+
+          </form>
+
+          <!-- CONFIRMATION -->
+
+          <div class="booking-confirmation"
+            id="bookingConfirmation"
+            role="status"
+            aria-live="polite"
+            hidden>
+
+            <div class="confirmation-icon">✓</div>
+
+            <span class="eyebrow">MAISON BISTRO</span>
+
+            <h3>Your evening<br><em>starts here.</em></h3>
+
+            <p class="confirmation-message">
+              Your demo reservation request has been prepared.
+            </p>
+
+            <div class="confirmation-details">
+              <div>
+                <span>GUEST</span>
+                <strong id="confirmName"></strong>
+              </div>
+
+              <div>
+                <span>DATE</span>
+                <strong id="confirmDate"></strong>
+              </div>
+
+              <div>
+                <span>TIME</span>
+                <strong id="confirmTime"></strong>
+              </div>
+
+              <div>
+                <span>PARTY SIZE</span>
+                <strong id="confirmGuests"></strong>
+              </div>
+            </div>
+
+            <p class="confirmation-notice">
+              Demo only — no actual table has been booked.
+            </p>
+
+            <button type="button" class="btn btn-outline"
+              id="newReservation">
+              Make Another Reservation
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- EXPERIENCE -->
+
+    <section class="reservation-experience">
+
+      <div class="reservation-experience-image">
+        <img
+          src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1800&q=90"
+          alt="Warm and intimate restaurant interior"
+          loading="lazy">
+      </div>
+
+      <div class="reservation-experience-overlay"></div>
+
+      <div class="reservation-experience-content reveal">
+
+        <span class="eyebrow">BEYOND THE TABLE</span>
+
+        <h2>
+          Thoughtful details.<br>
+          <em>Beautiful moments.</em>
+        </h2>
+
+        <p>
+          From the atmosphere to the final course,
+          every detail is designed to make your
+          experience feel special.
+        </p>
+
+      </div>
+
+    </section>
+
+    <!-- CTA -->
+
+    <section class="reservation-section">
+
+      <span class="eyebrow">WE LOOK FORWARD TO WELCOMING YOU</span>
+
+      <h2>
+        Until we meet<br>
+        <em>at Maison.</em>
+      </h2>
+
+      <a href="menu.html" class="btn btn-gold">
+        Explore Our Menu ↗
+      </a>
+
+      <div class="reservation-decoration">M</div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+
+  <footer class="footer">
+
+    <div class="footer-top">
+
+      <div class="footer-brand">
+        <a href="index.html" class="logo">MAISON<span>.</span></a>
+        <p>The art of exceptional dining.</p>
+      </div>
+
+      <div class="footer-column">
+        <h4>EXPLORE</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">Our Story</a>
+        <a href="menu.html">Our Menu</a>
+        <a href="reservations.html">Reservations</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>VISIT US</h4>
+        <p>Abuja, Nigeria</p>
+        <p>Tuesday – Sunday</p>
+        <p>12 PM – 10 PM</p>
+      </div>
+
+      <div class="footer-column">
+        <h4>CONNECT</h4>
+        <a href="contact.html">Contact Us ↗</a>
+        <a href="index.html">Instagram ↗</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 MAISON BISTRO. DEMO BRAND.</span>
+      <span>CRAFTED WITH INTENTION.</span>
+      <a href="#">BACK TO TOP ↑</a>
+    </div>
+
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/ScrollTrigger.min.js"></script>
+
+  <script src="js/main.js"></script>
+  <script src="js/reservation.js"></script>
+
+</body>
+</html>

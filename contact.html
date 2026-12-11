@@ -1,0 +1,369 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get in touch with Maison Bistro. We would love to hear from you.">
+    <title>Contact | Maison Bistro</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contact.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <a href="index.html" class="logo">MAISON<span>.</span></a>
+
+        <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">Our Story</a>
+            <a href="menu.html">Menu</a>
+            <a href="experience.html">Experience</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+
+        <a href="reservations.html" class="nav-reserve">Reserve a Table</a>
+
+        <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+
+    <main>
+
+        <!-- CONTACT HERO -->
+        <section class="contact-hero">
+
+            <div class="contact-hero-image"></div>
+            <div class="contact-hero-overlay"></div>
+
+            <div class="contact-hero-content">
+                <span class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</span>
+
+                <h1>
+                    Let's start a<br>
+                    <em>conversation.</em>
+                </h1>
+
+                <p>
+                    Questions, enquiries or simply a hello.
+                    We're always happy to connect.
+                </p>
+
+                <a href="#contact-main" class="contact-scroll">
+                    GET IN TOUCH <span>↓</span>
+                </a>
+            </div>
+
+            <div class="contact-hero-bottom">
+                <span>MAISON BISTRO</span>
+                <span>ABUJA · NIGERIA</span>
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT INTRO -->
+        <section class="contact-intro section-padding" id="contact-main">
+
+            <div class="contact-intro-top reveal">
+                <span class="eyebrow">GET IN TOUCH</span>
+                <span class="contact-index">01 — CONTACT</span>
+            </div>
+
+            <div class="contact-intro-grid">
+
+                <div class="contact-intro-heading reveal">
+                    <h2>
+                        Every great<br>
+                        experience begins<br>
+                        with a <em>hello.</em>
+                    </h2>
+                </div>
+
+                <div class="contact-intro-copy reveal">
+                    <p>
+                        Whether you're planning a visit, arranging a special
+                        occasion or have a question about our menu, we'd
+                        love to hear from you.
+                    </p>
+
+                    <p>
+                        Send us a message and let's make something
+                        memorable happen.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT DETAILS + FORM -->
+        <section class="contact-main-section">
+
+            <div class="contact-main-grid">
+
+                <!-- CONTACT DETAILS -->
+                <div class="contact-details reveal">
+
+                    <span class="eyebrow">CONTACT INFORMATION</span>
+
+                    <h2>
+                        We'd be happy<br>
+                        to <em>connect.</em>
+                    </h2>
+
+                    <div class="contact-detail-item">
+                        <span class="detail-label">EMAIL</span>
+                        <span>Email details will be published soon.</span>
+                    </div>
+
+                    <div class="contact-detail-item">
+                        <span class="detail-label">LOCATION</span>
+                        <p>Abuja, Nigeria</p>
+                        <small>Concept location — fictional restaurant project.</small>
+                    </div>
+
+                    <div class="contact-detail-item">
+                        <span class="detail-label">OPENING HOURS</span>
+                        <p>Tuesday – Sunday</p>
+                        <p>12:00 PM – 10:00 PM</p>
+                        <small>Monday — Closed</small>
+                    </div>
+
+                    <div class="contact-socials">
+                        <span class="detail-label">FOLLOW OUR JOURNEY</span>
+
+                        <div>
+                            <span>Instagram details coming soon.</span>
+                            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">Facebook ↗</a>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- CONTACT FORM -->
+                <div class="contact-form-wrapper reveal">
+
+                    <div class="form-heading">
+                        <span class="eyebrow">SEND US A MESSAGE</span>
+                        <h3>Tell us what's on your mind.</h3>
+                        <p>Fill in the details below and we'll take it from there.</p>
+                    </div>
+
+                    <form id="contactForm">
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contactName">YOUR NAME</label>
+                                <input
+                                    type="text"
+                                    id="contactName"
+                                    name="name"
+                                    placeholder="Full name"
+                                    required
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contactEmail">EMAIL ADDRESS</label>
+                                <input
+                                    type="email"
+                                    id="contactEmail"
+                                    name="email"
+                                    placeholder="you@example.com"
+                                    required
+                                >
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactSubject">SUBJECT</label>
+                            <select id="contactSubject" name="subject" required>
+                                <option value="" disabled selected>Select a subject</option>
+                                <option value="General enquiry">General enquiry</option>
+                                <option value="Reservation enquiry">Reservation enquiry</option>
+                                <option value="Private event">Private event</option>
+                                <option value="Feedback">Feedback</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactMessage">YOUR MESSAGE</label>
+                            <textarea
+                                id="contactMessage"
+                                name="message"
+                                rows="6"
+                                placeholder="Write your message here..."
+                                required
+                            ></textarea>
+                        </div>
+
+                        <button type="submit" class="contact-submit">
+                            SEND MESSAGE <span>↗</span>
+                        </button>
+
+                        <p class="form-note">
+                            Demo form only: messages are validated in your browser but are not sent or stored.
+                        </p>
+
+                        <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- LOCATION SECTION -->
+        <section class="contact-location">
+
+            <div class="location-image">
+                <img
+                    src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1800&q=90"
+                    alt="Elegant restaurant interior"
+                >
+            </div>
+
+            <div class="location-overlay"></div>
+
+            <div class="location-content reveal">
+                <span class="eyebrow">THE MAISON EXPERIENCE</span>
+
+                <h2>
+                    A place for<br>
+                    <em>good moments.</em>
+                </h2>
+
+                <p>
+                    We look forward to welcoming you to an experience
+                    shaped by thoughtful hospitality and exceptional food.
+                </p>
+
+                <a href="reservations.html" class="btn btn-gold">
+                    MAKE A RESERVATION
+                </a>
+            </div>
+
+        </section>
+
+
+        <!-- FAQ / QUICK INFORMATION -->
+        <section class="contact-faq section-padding">
+
+            <div class="contact-faq-heading reveal">
+                <span class="eyebrow">A LITTLE MORE INFORMATION</span>
+                <h2>Before you <em>reach out.</em></h2>
+            </div>
+
+            <div class="contact-faq-list">
+
+                <div class="contact-faq-item reveal">
+                    <span>01</span>
+                    <div>
+                        <h3>Can I make a reservation online?</h3>
+                        <p>
+                            Yes. Visit our reservations page to complete
+                            the reservation demonstration form.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="contact-faq-item reveal">
+                    <span>02</span>
+                    <div>
+                        <h3>Can I enquire about private events?</h3>
+                        <p>
+                            Absolutely. Select "Private event" in the
+                            contact form and tell us about your plans.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="contact-faq-item reveal">
+                    <span>03</span>
+                    <div>
+                        <h3>Where can I find the menu?</h3>
+                        <p>
+                            Explore our menu page to discover our
+                            selection of dishes and drinks.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-top">
+
+            <div class="footer-brand">
+                <a href="index.html" class="logo">MAISON<span>.</span></a>
+                <p>
+                    An appreciation of good food,
+                    thoughtful details and meaningful moments.
+                </p>
+            </div>
+
+            <div class="footer-column">
+                <h4>EXPLORE</h4>
+                <a href="index.html">Home</a>
+                <a href="about.html">Our Story</a>
+                <a href="menu.html">Menu</a>
+                <a href="experience.html">Experience</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>INFORMATION</h4>
+                <a href="reservations.html">Reservations</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>FOLLOW</h4>
+                <span>Instagram details coming soon.</span>
+                <a href="https://facebook.com">Facebook</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 MAISON BISTRO. CONCEPT PROJECT.</p>
+            <p>CRAFTED WITH INTENTION.</p>
+        </div>
+
+    </footer>
+
+
+    <!-- GSAP -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/ScrollTrigger.min.js"></script>
+
+    <script src="js/main.js"></script>
+    <script src="js/contact.js"></script>
+
+</body>
+</html>

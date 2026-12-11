@@ -1,0 +1,356 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore the Maison Bistro gallery — food, interiors and memorable dining moments.">
+    <title>Gallery | Maison Bistro</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/gallery.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <a href="index.html" class="logo">MAISON<span>.</span></a>
+
+        <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">Our Story</a>
+            <a href="menu.html">Menu</a>
+            <a href="experience.html">Experience</a>
+            <a href="gallery.html" class="active">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <a href="reservations.html" class="nav-reserve">Reserve a Table</a>
+
+        <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+
+    <main>
+
+        <!-- HERO -->
+        <section class="gallery-hero">
+
+            <div class="gallery-hero-image"></div>
+            <div class="gallery-hero-overlay"></div>
+
+            <div class="gallery-hero-content">
+                <span class="eyebrow">A VISUAL JOURNEY</span>
+
+                <h1>
+                    Moments<br>
+                    worth <em>keeping.</em>
+                </h1>
+
+                <p>
+                    A closer look at the flavours, atmosphere
+                    and details that make Maison special.
+                </p>
+
+                <a href="#gallery-main" class="gallery-hero-link">
+                    EXPLORE THE GALLERY <span>↓</span>
+                </a>
+            </div>
+
+            <div class="gallery-hero-footer">
+                <span>MAISON BISTRO</span>
+                <span>01 — VISUAL COLLECTION</span>
+            </div>
+
+        </section>
+
+
+        <!-- INTRO -->
+        <section class="gallery-intro section-padding">
+
+            <div class="gallery-intro-top">
+                <span class="eyebrow">THE MAISON COLLECTION</span>
+                <span class="gallery-index">01 / 04</span>
+            </div>
+
+            <div class="gallery-intro-grid">
+
+                <h2 class="reveal">
+                    Every image<br>
+                    tells a <em>story.</em>
+                </h2>
+
+                <p class="reveal">
+                    From carefully prepared dishes to the atmosphere
+                    around the table, discover the visual details
+                    behind the Maison Bistro experience.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- GALLERY -->
+        <section class="gallery-main section-padding" id="gallery-main">
+
+            <div class="gallery-heading reveal">
+                <div>
+                    <span class="eyebrow">EXPLORE OUR WORLD</span>
+                    <h2>The <em>collection.</em></h2>
+                </div>
+
+                <p>
+                    A curated selection of food, spaces and moments.
+                </p>
+            </div>
+
+
+            <!-- FILTERS -->
+            <div class="gallery-filters" role="group" aria-label="Filter gallery images">
+
+                <button class="gallery-filter active" data-filter="all" aria-pressed="true">All Moments</button>
+                <button class="gallery-filter" data-filter="food" aria-pressed="false">Food</button>
+                <button class="gallery-filter" data-filter="interior" aria-pressed="false">Interiors</button>
+                <button class="gallery-filter" data-filter="craft" aria-pressed="false">Culinary Craft</button>
+                <button class="gallery-filter" data-filter="details" aria-pressed="false">Details</button>
+
+            </div>
+
+
+            <!-- IMAGE GRID -->
+            <div class="gallery-grid">
+
+                <article class="gallery-card gallery-card-tall" data-category="interior">
+                    <img
+                        src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1100&q=85"
+                        alt="Elegant restaurant dining room"
+                        loading="lazy"
+                    >
+                    <div class="gallery-card-overlay">
+                        <span>01 / INTERIORS</span>
+                        <h3>The Setting</h3>
+                    </div>
+                </article>
+
+
+                <article class="gallery-card" data-category="food">
+                    <img
+                        src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=85"
+                        alt="Freshly prepared gourmet food"
+                        loading="lazy"
+                    >
+                    <div class="gallery-card-overlay">
+                        <span>02 / FOOD</span>
+                        <h3>Flavours in Focus</h3>
+                    </div>
+                </article>
+
+
+                <article class="gallery-card" data-category="craft">
+                    <img
+                        src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1000&q=85"
+                        alt="Chef working in a professional kitchen"
+                        loading="lazy"
+                    >
+                    <div class="gallery-card-overlay">
+                        <span>03 / CULINARY CRAFT</span>
+                        <h3>Behind the Craft</h3>
+                    </div>
+                </article>
+
+
+                <article class="gallery-card" data-category="food">
+                    <img
+                        src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?auto=format&fit=crop&w=1000&q=85"
+                        alt="Beautifully presented restaurant dish"
+                        loading="lazy"
+                    >
+                    <div class="gallery-card-overlay">
+                        <span>04 / FOOD</span>
+                        <h3>Made to Savour</h3>
+                    </div>
+                </article>
+
+
+                <article class="gallery-card gallery-card-wide" data-category="interior">
+                    <img
+                        src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1500&q=85"
+                        alt="Warm and inviting restaurant interior"
+                        loading="lazy"
+                    >
+                    <div class="gallery-card-overlay">
+                        <span>05 / INTERIORS</span>
+                        <h3>A Place to Gather</h3>
+                    </div>
+                </article>
+
+
+                <article class="gallery-card" data-category="details">
+                    <img
+                        src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?auto=format&fit=crop&w=1000&q=85"
+                        alt="Fine dining food presentation"
+                        loading="lazy"
+                    >
+                    <div class="gallery-card-overlay">
+                        <span>06 / DETAILS</span>
+                        <h3>The Finishing Touch</h3>
+                    </div>
+                </article>
+
+
+                <article class="gallery-card" data-category="food">
+                    <img
+                        src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=1000&q=85"
+                        alt="Gourmet dish with fresh ingredients"
+                        loading="lazy"
+                    >
+                    <div class="gallery-card-overlay">
+                        <span>07 / FOOD</span>
+                        <h3>Fresh Perspectives</h3>
+                    </div>
+                </article>
+
+
+                <article class="gallery-card" data-category="craft">
+                    <img
+                        src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=1000&q=85"
+                        alt="Chef preparing a restaurant dish"
+                        loading="lazy"
+                    >
+                    <div class="gallery-card-overlay">
+                        <span>08 / CULINARY CRAFT</span>
+                        <h3>Made with Intention</h3>
+                    </div>
+                </article>
+
+
+                <article class="gallery-card" data-category="details">
+                    <img
+                        src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?auto=format&fit=crop&w=1000&q=85"
+                        alt="Restaurant dish detail"
+                        loading="lazy"
+                    >
+                    <div class="gallery-card-overlay">
+                        <span>09 / DETAILS</span>
+                        <h3>In Every Detail</h3>
+                    </div>
+                </article>
+
+            </div>
+
+            <p class="gallery-empty" hidden>No images found in this category.</p>
+
+        </section>
+
+
+        <!-- EDITORIAL QUOTE -->
+        <section class="gallery-quote">
+
+            <div class="gallery-quote-overlay"></div>
+
+            <div class="gallery-quote-content reveal">
+                <span class="eyebrow">THE MAISON PHILOSOPHY</span>
+
+                <h2>
+                    Beauty lives in<br>
+                    the <em>details.</em>
+                </h2>
+
+                <p>
+                    A thoughtful plate. A welcoming space.
+                    An evening worth remembering.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- CTA -->
+        <section class="gallery-cta section-padding">
+
+            <div class="gallery-cta-content reveal">
+                <span class="eyebrow">EXPERIENCE IT YOURSELF</span>
+
+                <h2>
+                    Some moments<br>
+                    are better <em>experienced.</em>
+                </h2>
+
+                <p>
+                    Let the next memorable moment be yours.
+                </p>
+
+                <a href="reservations.html" class="btn btn-gold">
+                    RESERVE YOUR TABLE
+                </a>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-top">
+
+            <div class="footer-brand">
+                <a href="index.html" class="logo">MAISON<span>.</span></a>
+                <p>
+                    An appreciation of good food,
+                    thoughtful details and meaningful moments.
+                </p>
+            </div>
+
+            <div class="footer-column">
+                <h4>EXPLORE</h4>
+                <a href="index.html">Home</a>
+                <a href="about.html">Our Story</a>
+                <a href="menu.html">Menu</a>
+                <a href="experience.html">Experience</a>
+                <a href="gallery.html">Gallery</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>INFORMATION</h4>
+                <a href="reservations.html">Reservations</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>FOLLOW</h4>
+                <span>Instagram details coming soon.</span>
+                <a href="https://facebook.com">Facebook</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 MAISON BISTRO. CONCEPT PROJECT.</p>
+            <p>CRAFTED WITH INTENTION.</p>
+        </div>
+
+    </footer>
+
+
+    <!-- GSAP -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/ScrollTrigger.min.js"></script>
+
+    <script src="js/main.js"></script>
+    <script src="js/gallery.js"></script>
+
+</body>
+</html>

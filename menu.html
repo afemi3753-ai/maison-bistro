@@ -1,0 +1,532 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171411">
+
+  <title>Our Menu | Maison Bistro</title>
+  <meta name="description" content="Explore the signature dishes and culinary creations of Maison Bistro.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+
+  <header class="header" id="header">
+
+    <a href="index.html" class="logo">MAISON<span>.</span></a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">Our Story</a>
+      <a href="menu.html" class="active">Our Menu</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <a href="reservations.html" class="nav-reserve">
+      Reserve a Table <span>↗</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+      aria-label="Toggle navigation" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+
+  </header>
+
+  <main>
+
+    <!-- MENU HERO -->
+
+    <section class="hero menu-hero">
+
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+
+        <span class="eyebrow hero-eyebrow">
+          AN EXPRESSION OF CULINARY ART
+        </span>
+
+        <h1>
+          The art of<br>
+          <em>good taste.</em>
+        </h1>
+
+        <p>
+          Thoughtfully selected ingredients.
+          Beautifully composed dishes.
+          An experience worth remembering.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#menu-collection" class="btn btn-gold">
+            Explore The Menu <span>↓</span>
+          </a>
+        </div>
+
+      </div>
+
+      <div class="hero-bottom">
+        <span>THE MAISON MENU</span>
+        <span>SEASONAL COLLECTION</span>
+        <span>2026 EDITION</span>
+      </div>
+
+    </section>
+
+    <!-- INTRODUCTION -->
+
+    <section class="menu-intro section-padding">
+
+      <span class="eyebrow">A NOTE FROM OUR KITCHEN</span>
+
+      <h2>
+        Every plate tells<br>
+        a <em>different story.</em>
+      </h2>
+
+      <p>
+        Our menu celebrates the relationship
+        between exceptional ingredients,
+        creative expression and timeless
+        culinary techniques.
+      </p>
+
+      <div class="menu-intro-line"></div>
+
+    </section>
+
+    <!-- MENU COLLECTION -->
+
+    <section class="menu-collection section-padding"
+      id="menu-collection">
+
+      <div class="menu-section-heading">
+
+        <div>
+          <span class="eyebrow">DISCOVER OUR COLLECTION</span>
+          <h2>The <em>menu.</em></h2>
+        </div>
+
+        <span class="menu-edition">MAISON / 001</span>
+
+      </div>
+
+      <!-- CATEGORY FILTERS -->
+
+      <div class="menu-filters" role="group"
+        aria-label="Filter menu by category">
+
+        <button class="filter-btn active"
+          data-filter="all" aria-pressed="true">
+          All Dishes <span>08</span>
+        </button>
+
+        <button class="filter-btn"
+          data-filter="starters" aria-pressed="false">
+          Starters
+        </button>
+
+        <button class="filter-btn"
+          data-filter="mains" aria-pressed="false">
+          Main Courses
+        </button>
+
+        <button class="filter-btn"
+          data-filter="desserts" aria-pressed="false">
+          Desserts
+        </button>
+
+        <button class="filter-btn"
+          data-filter="drinks" aria-pressed="false">
+          Drinks
+        </button>
+
+      </div>
+
+      <!-- FOOD GRID -->
+
+      <div class="menu-grid">
+
+        <!-- STARTER 1 -->
+
+        <article class="menu-card" data-category="starters">
+
+          <div class="menu-card-image">
+            <img
+              src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=85"
+              alt="Fresh garden salad"
+              loading="lazy">
+
+            <span class="menu-card-number">01</span>
+          </div>
+
+          <div class="menu-card-info">
+
+            <div class="menu-card-title">
+              <h3>Garden Composition</h3>
+              <span>₦12,500</span>
+            </div>
+
+            <p>
+              Seasonal greens, delicate herbs,
+              roasted nuts and citrus dressing.
+            </p>
+
+            <span class="dish-category">STARTER</span>
+
+          </div>
+
+        </article>
+
+        <!-- STARTER 2 -->
+
+        <article class="menu-card" data-category="starters">
+
+          <div class="menu-card-image">
+            <img
+              src="https://images.unsplash.com/photo-1476124369491-e7addf5db371?auto=format&fit=crop&w=900&q=85"
+              alt="Elegant gourmet soup"
+              loading="lazy">
+
+            <span class="menu-card-number">02</span>
+          </div>
+
+          <div class="menu-card-info">
+
+            <div class="menu-card-title">
+              <h3>Velvet Forest Soup</h3>
+              <span>₦10,000</span>
+            </div>
+
+            <p>
+              Creamy woodland mushroom soup,
+              aromatic herbs and toasted sourdough.
+            </p>
+
+            <span class="dish-category">STARTER</span>
+
+          </div>
+
+        </article>
+
+        <!-- MAIN 1 -->
+
+        <article class="menu-card" data-category="mains">
+
+          <div class="menu-card-image">
+            <img
+              src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=85"
+              alt="Gourmet steak main course"
+              loading="lazy">
+
+            <span class="menu-card-number">03</span>
+          </div>
+
+          <div class="menu-card-info">
+
+            <div class="menu-card-title">
+              <h3>Maison Signature Steak</h3>
+              <span>₦38,000</span>
+            </div>
+
+            <p>
+              Grilled premium beef, silky
+              potato purée and signature jus.
+            </p>
+
+            <span class="dish-category">MAIN COURSE</span>
+
+          </div>
+
+        </article>
+
+        <!-- MAIN 2 -->
+
+        <article class="menu-card" data-category="mains">
+
+          <div class="menu-card-image">
+            <img
+              src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=900&q=85"
+              alt="Fresh gourmet pasta"
+              loading="lazy">
+
+            <span class="menu-card-number">04</span>
+          </div>
+
+          <div class="menu-card-info">
+
+            <div class="menu-card-title">
+              <h3>Truffle Garden Pasta</h3>
+              <span>₦26,000</span>
+            </div>
+
+            <p>
+              Handmade pasta, aromatic truffle,
+              parmesan and fresh herbs.
+            </p>
+
+            <span class="dish-category">MAIN COURSE</span>
+
+          </div>
+
+        </article>
+
+        <!-- MAIN 3 -->
+
+        <article class="menu-card" data-category="mains">
+
+          <div class="menu-card-image">
+            <img
+              src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=900&q=85"
+              alt="Gourmet fish dish"
+              loading="lazy">
+
+            <span class="menu-card-number">05</span>
+          </div>
+
+          <div class="menu-card-info">
+
+            <div class="menu-card-title">
+              <h3>Coastal Elegance</h3>
+              <span>₦32,000</span>
+            </div>
+
+            <p>
+              Delicately prepared fish,
+              seasonal vegetables and lemon butter.
+            </p>
+
+            <span class="dish-category">MAIN COURSE</span>
+
+          </div>
+
+        </article>
+
+        <!-- DESSERT 1 -->
+
+        <article class="menu-card" data-category="desserts">
+
+          <div class="menu-card-image">
+            <img
+              src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=85"
+              alt="Luxury chocolate cake"
+              loading="lazy">
+
+            <span class="menu-card-number">06</span>
+          </div>
+
+          <div class="menu-card-info">
+
+            <div class="menu-card-title">
+              <h3>Midnight Chocolate</h3>
+              <span>₦14,000</span>
+            </div>
+
+            <p>
+              Rich chocolate layers, delicate
+              cream and seasonal berries.
+            </p>
+
+            <span class="dish-category">DESSERT</span>
+
+          </div>
+
+        </article>
+
+        <!-- DRINK 1 -->
+
+        <article class="menu-card" data-category="drinks">
+
+          <div class="menu-card-image">
+            <img
+              src="https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?auto=format&fit=crop&w=900&q=85"
+              alt="Fresh citrus mocktail"
+              loading="lazy">
+
+            <span class="menu-card-number">07</span>
+          </div>
+
+          <div class="menu-card-info">
+
+            <div class="menu-card-title">
+              <h3>Citrus No. 08</h3>
+              <span>₦8,500</span>
+            </div>
+
+            <p>
+              Fresh citrus, botanical notes
+              and sparkling water.
+            </p>
+
+            <span class="dish-category">BEVERAGE</span>
+
+          </div>
+
+        </article>
+
+        <!-- DESSERT 2 -->
+
+        <article class="menu-card" data-category="desserts">
+
+          <div class="menu-card-image">
+            <img
+              src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=85"
+              alt="Elegant berry dessert"
+              loading="lazy">
+
+            <span class="menu-card-number">08</span>
+          </div>
+
+          <div class="menu-card-info">
+
+            <div class="menu-card-title">
+              <h3>Berry Cloud</h3>
+              <span>₦11,500</span>
+            </div>
+
+            <p>
+              Delicate vanilla cream,
+              seasonal berries and crisp pastry.
+            </p>
+
+            <span class="dish-category">DESSERT</span>
+
+          </div>
+
+        </article>
+
+      </div>
+
+      <p class="menu-note">
+        All menu items and prices are fictional
+        examples created for this website concept.
+      </p>
+
+    </section>
+
+    <!-- CHEF SELECTION -->
+
+    <section class="chef-selection">
+
+      <div class="chef-selection-image">
+        <img
+          src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1800&q=90"
+          alt="Beautifully presented signature dish"
+          loading="lazy">
+      </div>
+
+      <div class="chef-selection-overlay"></div>
+
+      <div class="chef-selection-content reveal">
+
+        <span class="eyebrow">THE MAISON SIGNATURE</span>
+
+        <h2>
+          A little more<br>
+          <em>extraordinary.</em>
+        </h2>
+
+        <p>
+          An evolving selection of dishes
+          inspired by the seasons and the
+          creativity of our kitchen.
+        </p>
+
+        <a href="reservations.html" class="btn btn-gold">
+          Experience Maison ↗
+        </a>
+
+      </div>
+
+    </section>
+
+    <!-- RESERVATION CTA -->
+
+    <section class="reservation-section">
+
+      <span class="eyebrow">YOUR TABLE IS WAITING</span>
+
+      <h2>
+        Good taste is<br>
+        <em>meant to be shared.</em>
+      </h2>
+
+      <p>
+        Join us for an experience
+        thoughtfully made around you.
+      </p>
+
+      <a href="reservations.html" class="btn btn-gold">
+        Reserve Your Table ↗
+      </a>
+
+      <div class="reservation-decoration">M</div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+
+  <footer class="footer">
+
+    <div class="footer-top">
+
+      <div class="footer-brand">
+        <a href="index.html" class="logo">MAISON<span>.</span></a>
+        <p>The art of exceptional dining.</p>
+      </div>
+
+      <div class="footer-column">
+        <h4>EXPLORE</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">Our Story</a>
+        <a href="menu.html">Our Menu</a>
+        <a href="reservations.html">Reservations</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>VISIT US</h4>
+        <p>Abuja, Nigeria</p>
+        <p>Tuesday – Sunday</p>
+        <p>12 PM – 10 PM</p>
+      </div>
+
+      <div class="footer-column">
+        <h4>CONNECT</h4>
+        <a href="contact.html">Contact Us ↗</a>
+        <a href="#footer">Instagram ↗</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 MAISON BISTRO. DEMO BRAND.</span>
+      <span>CRAFTED WITH INTENTION.</span>
+      <a href="#">BACK TO TOP ↑</a>
+    </div>
+
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/ScrollTrigger.min.js"></script>
+
+  <script src="js/main.js"></script>
+
+</body>
+</html>
